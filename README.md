@@ -81,21 +81,21 @@ This document specifies the design of a next-generation **AI Analytics Hub**. Th
 ```python
 def greet():
     print("Code highlighting in Word!")
-```
-"""
+    ```
+    """
 
-# Convert to HTML (Web)
-html_output = parser.to_html(md_text, theme="dark", title="AI Hub Project")
-with open("output.html", "w", encoding="utf-8") as f:
-    f.write(html_output)
+    # Convert to HTML (Web)
+    html_output = parser.to_html(md_text, theme="dark", title="AI Hub Project")
+    with open("output.html", "w", encoding="utf-8") as f:
+        f.write(html_output)
 
-# Convert to Word (Corporate DOCX)
-parser.to_word(md_text, filename="output.docx")
+    # Convert to Word (Corporate DOCX)
+    parser.to_word(md_text, filename="output.docx")
 
-# Convert to JSON (API/App)
-json_output = parser.to_json(md_text)
-with open("output.json", "w", encoding="utf-8") as f:
-    f.write(json_output)
+    # Convert to JSON (API/App)
+    json_output = parser.to_json(md_text)
+    with open("output.json", "w", encoding="utf-8") as f:
+        f.write(json_output)
 ```
 
 ---
