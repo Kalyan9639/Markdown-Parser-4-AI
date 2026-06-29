@@ -1,5 +1,8 @@
 # Markdown Parser 4 AI
 
+<img width="1376" height="590" alt="banner" src="https://github.com/user-attachments/assets/a6808e15-6e4d-4e0e-b946-cb0997468e23" />
+
+
 <div align="center">
 
 ![Python Version](https://img.shields.io/badge/python-3.8%2B-blue?style=for-the-badge&logo=python)
