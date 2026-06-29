@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="markdown_parser",
-    version="1.1.0",
+    version="1.0.0",
     packages=find_packages(),
     install_requires=[
         "markdown",
